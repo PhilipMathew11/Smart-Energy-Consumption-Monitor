@@ -1,0 +1,8 @@
+joblib
+numpy
+streamlit
+pandas
+matplotlib
+matplotlib.pyplot 
+pathlib
+streamlit_autorefresh 
